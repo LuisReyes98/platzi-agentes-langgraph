@@ -820,6 +820,7 @@ dependencies = [
     { name = "langgraph-api" },
     { name = "langgraph-cli", extra = ["inmem"] },
     { name = "langgraph-sdk" },
+    { name = "pydantic" },
 ]
 
 [package.metadata]
@@ -831,6 +832,7 @@ requires-dist = [
     { name = "langgraph-api", specifier = ">=0.2.3" },
     { name = "langgraph-cli", extras = ["inmem"], specifier = ">=0.4.45" },
     { name = "langgraph-sdk", specifier = ">=0.1.61" },
+    { name = "pydantic", specifier = ">=2.14.4" },
 ]
 
 [[package]]
